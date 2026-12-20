@@ -16,7 +16,7 @@ UCI Individual Household Electric Power Consumption (UCI Machine Learning Reposi
 Cleaned the data in Python (pandas), aggregated minute readings to hourly averages, loaded them into PostgreSQL, and analysed them with SQL. Charts made in Excel.
 
 ## Findings
-1. **Peak hours:** average usage peaks at 20:00 (8 pm) at 1.9 kW and is lowest at 04:00 at X kW.
+1. **Peak hours:** average usage peaks at 20:00 (8 pm) at 1.9 kW and is lowest at 04:00.
 2. **Weekday vs weekend:** weekends average 1.23 kW against 1.04 kW on weekdays, about 18% higher.
 3. **Monthly trend:** average usage fell from 1.32 kW in March 2007 to 0.89 kW in April 2007, then rose to 1.63 kW by December 2007.
 
